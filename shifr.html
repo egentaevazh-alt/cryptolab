@@ -1,4 +1,4 @@
-<!doctype html><html lang="kk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="ozgeshifr — хабарламаны шифрлау, дешифрлау және email арқылы бөлісу студиясы."><title>ozgeshifr · Шифрлау студиясы</title><style>
+<!doctype html><html lang="kk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="ozgeshifr — хабарламаны шифрлау және дешифрлау студиясы."><title>ozgeshifr · Шифрлау студиясы</title><style>
 :root{color-scheme:light;--paper:#f8f5ed;--ink:#30243b;--accent:#9b4b35;--muted:#655e68;--line:#ded9d1}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.6 'Segoe UI',system-ui,sans-serif;background:var(--paper);color:var(--ink)}button,input,select,textarea{font:inherit}button,a,input,select,textarea{touch-action:manipulation}button{cursor:pointer}button:disabled{opacity:.45;cursor:default}header{background:var(--ink);color:white;border-bottom:3px solid #ba6948;padding:18px max(24px,5vw);display:flex;align-items:center;justify-content:space-between;gap:16px}header a{color:inherit;text-decoration:none}.brand{letter-spacing:.15em;font-size:20px;font-weight:800}.header-links{display:flex;gap:22px;font-size:14px}main{max-width:1350px;margin:auto;padding:45px 24px}h1{font-size:clamp(34px,5vw,66px);line-height:1.1;letter-spacing:-.045em;max-width:800px;margin:16px 0 24px}h2{font-size:26px;line-height:1.3;margin:0 0 14px}h3{font-size:19px;line-height:1.35;margin:12px 0}.intro{max-width:700px;color:var(--muted)}.eyebrow,.category{font-size:13px;font-weight:700;letter-spacing:.03em;color:var(--accent)}.catalogue{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:34px 0 55px}.cipher{display:flex;flex-direction:column;text-align:left;background:#fffefa;color:var(--ink);border:1px solid var(--line);border-radius:17px;padding:24px;min-height:245px;transition:border-color .15s,transform .15s}.cipher:hover{border-color:#ab879e;transform:translateY(-3px)}.cipher p{font-size:14px;color:var(--muted);margin:0 0 24px}.explore{margin-top:auto;border-top:1px solid var(--line);padding-top:13px;font-size:14px;font-weight:700}.panel{background:#fffefa;border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,34px);margin-bottom:24px;scroll-margin-top:20px}.row,.editors,#options{display:grid;grid-template-columns:1fr 1fr;gap:18px}.row{margin:20px 0}.editors{margin-top:24px}label{display:block;font-size:14px;font-weight:600}input,select,textarea{display:block;width:100%;border:1px solid #cfc6d3;border-radius:9px;background:white;color:var(--ink);padding:12px;margin-top:8px;min-width:0}textarea{resize:vertical;min-height:210px;line-height:1.7;font-family:ui-monospace,monospace}select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#665771 50%),linear-gradient(135deg,#665771 50%,transparent 50%);background-position:calc(100% - 20px) 23px,calc(100% - 15px) 23px;background-size:5px 5px;background-repeat:no-repeat;padding-right:36px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #9279ad;outline-offset:3px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}button.action,.file-label{padding:11px 17px;border:1px solid #cfc6d3;border-radius:9px;color:var(--ink);background:#f6f0f6;font-weight:600;font-size:14px}button.primary{background:var(--ink);color:white;border-color:var(--ink)}p{overflow-wrap:anywhere}.help{background:#f4edf5;border-left:3px solid #98799d;padding:14px 18px;border-radius:6px;color:#55485f;font-size:14px}.status{min-height:26px;color:#873e2e;font-weight:600;font-size:14px}.file-label{cursor:pointer;display:inline-block}.file-label input{position:absolute;width:1px;height:1px;padding:0;opacity:0}#visual{display:flex;gap:28px;flex-wrap:wrap;overflow:auto;margin-top:18px}#visual p{font-size:14px}table{border-collapse:collapse}td{border:1px solid #d6cbd8;min-width:35px;height:35px;padding:6px;text-align:center;font:14px ui-monospace,monospace;background:#fbf8fc}details{border-top:1px solid var(--line);padding-top:18px;margin-top:24px}summary{font-weight:600;cursor:pointer}details p,details li{font-size:14px;color:var(--muted)}code{background:#f1e8f2;padding:2px 5px;overflow-wrap:anywhere}.check{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:16px 0}.check input{width:18px;height:18px;flex-shrink:0;margin:3px 0 0}footer{display:flex;gap:20px;justify-content:space-between;font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding:24px 0}a{color:#77456d}.narrow{max-width:560px}.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}@media(max-width:1000px){.catalogue{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){main{padding:30px 16px}.catalogue,.row,.editors,#options{grid-template-columns:1fr}.cipher{min-height:180px}header{padding:16px}.header-links{gap:12px;font-size:13px}footer{flex-direction:column;gap:8px}h2{font-size:23px}}
 
 :root{color-scheme:dark;--paper:#0c131b;--ink:#eaf4ef;--accent:#8be1b5;--muted:#a3b6b0;--line:#293b42}
@@ -33,23 +33,104 @@ a{color:#a9f0c7}
 details{border-color:#34464c}
 footer{border-color:#293b42}
 @media(max-width:620px){main{padding-top:36px}.brand{font-size:21px}.header-links{font-size:12px;gap:10px}.intro{font-size:16px}.catalogue{margin-top:30px}.cipher{min-height:180px}}
-</style></head><body><header><a href="#" class="brand">ozgeshifr.</a><nav class="header-links"><a href="#catalogue">Шифрлар</a><a href="#workspace">Зертхана</a><a href="#emailPanel">Email</a></nav></header><main>
-<div class="eyebrow">ШИФРЛАУ СТУДИЯСЫ</div><h1>Құпияны<br>өзің басқар.</h1><p class="intro">Шифрды таңдап, хабарлама мен кілтті енгізіңіз. Нәтижені кері ашып тексеріңіз немесе досыңызға email арқылы жіберіңіз.</p>
+
+:root {
+ color-scheme: dark;
+ --accent: #fb7185;
+ --accent-rgb: 251, 113, 133;
+ --on-accent: #17090c;
+ --paper: #0a0a0d;
+ --ink: #f4f4f5;
+ --muted: #b6b6c0;
+ --line: #303039;
+}
+body { background: radial-gradient(ellipse at 90% 0%, rgba(var(--accent-rgb), .13), transparent 42%), var(--paper); }
+header { background: #0a0a0df2; border-color: var(--line); }
+.brand, .eyebrow, a, .explore, .cipher .category { color: var(--accent); }
+.header-links a { color: var(--ink); }
+.header-links a:hover { color: var(--accent); }
+h1 { font-size: clamp(42px, 6.2vw, 78px); max-width: 900px; }
+.cipher {
+ background: linear-gradient(145deg, #19191f, #101014);
+ border-color: var(--line);
+ border-radius: 18px;
+ padding: 25px;
+}
+.cipher:hover { background: rgba(var(--accent-rgb), .075); border-color: var(--accent); }
+.cipher .category { font-size: 13px; }
+.explore { border-color: var(--line); }
+.panel { background: #141419; border-color: var(--line); border-radius: 20px; }
+input, select, textarea { background-color: #0c0c10; border-color: #41414c; color: var(--ink); }
+select {
+ background-image: linear-gradient(45deg, transparent 50%, var(--accent) 50%), linear-gradient(135deg, var(--accent) 50%, transparent 50%);
+}
+button.action, .file-label { background: #24242d; border-color: #41414c; color: var(--ink); }
+button.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.help { background: rgba(var(--accent-rgb), .08); color: #dedee5; border-left-color: var(--accent); }
+td { background: #101014; color: var(--ink); border-color: #41414c; }
+.status { color: #ffcbb8; }
+.file-note { color: var(--muted); font-size: 14px; margin-bottom: 0; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline-color: var(--accent); }
+footer { border-color: var(--line); }
+.appearance {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 20px;
+ flex-wrap: wrap;
+ padding: 24px 28px;
+ margin-top: 34px;
+ background: rgba(var(--accent-rgb), .035);
+ border: 1px solid var(--line);
+ border-radius: 18px;
+ scroll-margin-top: 20px;
+}
+.appearance h2 { font-size: 19px; margin: 0 0 4px; }
+.appearance p { color: var(--muted); font-size: 14px; margin: 0; }
+.theme-options { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.theme-button, .custom-theme {
+ display: flex;
+ align-items: center;
+ gap: 9px;
+ background: #19191f;
+ color: var(--ink);
+ border: 1px solid #41414c;
+ border-radius: 10px;
+ padding: 10px 13px;
+ font-size: 14px;
+ font-weight: 600;
+}
+.theme-button[aria-pressed="true"] { border-color: var(--accent); background: rgba(var(--accent-rgb), .12); }
+.swatch { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
+.swatch.red { background: #fb7185; }
+.swatch.emerald { background: #34d399; }
+.custom-theme input { width: 30px; height: 28px; padding: 2px; margin: 0; cursor: pointer; }
+.catalogue { margin-top: 24px; }
+@media(max-width:620px) {
+ .appearance { padding: 20px; }
+ .theme-options { width: 100%; }
+ .theme-button, .custom-theme { padding: 10px; }
+}
+</style></head><body><header><a href="#" class="brand">ozgeshifr.</a><nav class="header-links"><a href="#catalogue">Шифрлар</a><a href="#workspace">Зертхана</a><a href="#appearance">Түс таңдау</a></nav></header><main>
+<div class="eyebrow">ШИФРЛАУ СТУДИЯСЫ</div><h1>Құпияны<br>өзің басқар.</h1><p class="intro">Шифрды таңдап, хабарлама мен кілтті енгізіңіз. Нәтижені кері ашып тексеріңіз, көшіріңіз немесе файлға сақтаңыз.</p>
+
+<section class="appearance" id="appearance" aria-labelledby="appearanceTitle">
+ <div><h2 id="appearanceTitle">Өзіңе сай түсті таңда</h2><p>Таңдауың осы браузерде сақталады.</p></div>
+ <div class="theme-options" role="group" aria-label="Сайт түсі">
+  <button type="button" id="themeRed" class="theme-button" aria-pressed="true"><span class="swatch red"></span>Қызыл-қара</button>
+  <button type="button" id="themeEmerald" class="theme-button" aria-pressed="false"><span class="swatch emerald"></span>Изумруд</button>
+  <label class="custom-theme">Өз түсім<input type="color" id="customColor" value="#fb7185" aria-label="Өз түсімді таңдау"></label>
+ </div>
+ <p id="themeStatus" class="visually-hidden" role="status"></p>
+</section>
 <div class="catalogue" id="catalogue"></div>
 <section class="panel" id="workspace"><h2 id="title">Зертхана</h2><p id="description"></p><div class="row"><label>Шифр<select id="algorithm"></select></label><label>Әліпби<select id="alphabet"><option value="kz">Қазақша · 42 әріп</option><option value="ru">Русский · 33 буквы</option><option value="latin">Latin · 26 letters</option></select></label></div>
 <div class="row"><label>Әрекет<select id="mode"><option value="encrypt">Шифрлау</option><option value="decrypt">Дешифрлау</option></select></label><div class="actions"><button class="action" id="example">Мысал енгізу</button><label class="file-label">ozgeshifr файлын ашу<input type="file" id="import" accept=".json,application/json"></label></div></div>
 <div id="options"></div><p class="help" id="help"></p><div class="editors"><label>Хабарлама<textarea id="input" spellcheck="false" placeholder="Хабарламаны осы жерге енгізіңіз…"></textarea></label><label>Нәтиже<textarea id="output" readonly spellcheck="false" placeholder="Нәтиже осы жерде шығады…"></textarea></label></div>
 <div class="actions"><button class="action primary" id="run">Орындау</button><button class="action" id="swap" disabled>Кері әрекет</button><button class="action" id="copy" disabled>Көшіру</button><button class="action" id="txt" disabled>TXT сақтау</button><button class="action" id="packet" disabled>ozgeshifr файлын сақтау</button><button class="action" id="clear">Тазалау</button></div>
-<p class="status" id="status" role="status"></p><div id="visual"></div>
+<p class="file-note">ozgeshifr файлы алгоритмді, әліпбиді және нәтижені сақтайды. Қайта ашқанда кілтті енгізіңіз.</p><p class="status" id="status" role="status"></p><div id="visual"></div>
 </section>
-<section class="panel" id="emailPanel"><h2>Досыңызға жіберіңіз</h2><p class="intro">Алдымен хабарламаны өңдеңіз. Хатқа соңғы нәтиже, алгоритм мен әліпби туралы ақпарат қосылады. Алушы кілтті енгізіп, мәтінді кері аша алады.</p>
-<label class="narrow">Алушының email мекенжайы<input id="email" type="email" autocomplete="email" placeholder="friend@example.com" maxlength="254"></label>
-<label class="check"><input type="checkbox" id="includeKey"><span>Кілтті немесе парольді хатқа және ozgeshifr файлына қосу. Бір хатта кілт те болса, сол хатты көрген адам хабарламаны аша алады.</span></label>
-<div class="actions"><button class="action primary" id="send" disabled>Email жіберу</button><button class="action" id="mail" disabled>Поштада хат дайындау</button><button class="action" id="eml" disabled>Хатты EML ретінде сақтау</button></div><p class="status" id="emailStatus" role="status"></p>
-<details><summary>Тікелей email жіберуді баптау</summary><p>EmailJS аккаунтыңызда пошта қызметін жалғаңыз. Үлгіде алушы өрісін <code>{{to_email}}</code>, тақырыпты <code>{{subject}}</code>, хат мәтінін <code>{{message}}</code> етіп қойыңыз. Үлгі мәтінінде айнымалылардың қос жақшасын қолданыңыз. Сайт доменін EmailJS рұқсат тізіміне қосыңыз.</p><p>Төмендегі үш мәнді EmailJS панелінен көшіріңіз. Public Key — жария кілт. Поштаңыздың паролін бұл өрістерге енгізбеңіз. Баптау осы браузерде сақталады.</p>
-<div class="row"><label>Service ID<input id="service" placeholder="service_..." autocomplete="off"></label><label>Template ID<input id="template" placeholder="template_..." autocomplete="off"></label></div><label class="narrow">Public Key<input id="publicKey" autocomplete="off"></label><div class="actions"><button class="action" id="saveSettings">Баптауды сақтау</button></div><p id="settingsStatus" role="status"></p><a href="https://www.emailjs.com/docs/rest-api/send/" target="_blank" rel="noopener">EmailJS нұсқаулығы</a></details>
-<details><summary>Досым хабарламаны қалай ашады?</summary><ol><li>Сайт сілтемесін немесе төмендегі HTML файлын досыңызға беріңіз. Сілтеме кіруді сұраса, HTML файлын қолдануға болады.</li><li>Нәтижені хатпен жіберіңіз. Кілтті бөлек беріңіз немесе «Кілтті хатқа қосу» белгісін таңдаңыз.</li><li>Досыңыз сол алгоритмді, әліпбиді және «Дешифрлау» әрекетін таңдап, хабарлама мен кілтті енгізеді.</li><li>ozgeshifr JSON файлын жіберсеңіз, досыңыз оны «ozgeshifr файлын ашу» арқылы жүктей алады.</li></ol></details>
-</section><div class="actions"><button class="action" id="source">Сайттың HTML кодын жүктеу</button></div><footer><strong>ozgeshifr. / Шифрлау студиясы</strong><span>Классикалық шифрлар — оқу үшін. Парольмен шифрлау үшін AES таңдаңыз.</span></footer></main>
+<div class="actions"><button class="action" id="source">Сайттың HTML кодын жүктеу</button></div><footer><strong>ozgeshifr. / Шифрлау студиясы</strong><span>Классикалық шифрлар — оқу үшін. Парольмен шифрлау үшін AES таңдаңыз.</span></footer></main>
 <script>
 'use strict';
 const Alphabets = {
@@ -348,8 +429,7 @@ let current='caesar',snapshot=null,busy=false;
 const def=()=>Definitions.find(item=>item.id===current);
 function invalidate(){
  snapshot=null;$('output').value='';$('status').textContent='';
- for(const id of ['copy','swap','txt','packet','mail','send','eml'])$(id).disabled=true;
- $('emailStatus').textContent='';
+ for(const id of ['copy','swap','txt','packet'])$(id).disabled=true;
 }
 function fieldValues(){
  return Object.fromEntries(def().fields.map(([name])=>[name,$('field_'+name).value]));
@@ -424,23 +504,8 @@ function assertSnapshot(){
 }
 function payload(){
  assertSnapshot();
- const settings=$('includeKey').checked?snapshot.options:{};
+ const settings={};
  return {format:'ozgeshifr',version:1,algorithm:snapshot.algorithm,alphabet:snapshot.alphabet,operation:snapshot.decrypt?'encrypt':'decrypt',settings,text:snapshot.result};
-}
-function emailContent(){
- assertSnapshot();
- const definition=Definitions.find(item=>item.id===snapshot.algorithm);
- const lines=['ozgeshifr · '+definition.name,'Әліпби · '+$('alphabet').selectedOptions[0].text,'Нәтиже · '+(snapshot.decrypt?'ашылған мәтін':'шифрмәтін'),''];
- if($('includeKey').checked)for(const [name,label] of definition.fields)lines.push(label+' · '+snapshot.options[name]);
- lines.push('','----- ХАБАРЛАМА БАСТАЛДЫ -----',snapshot.result,'----- ХАБАРЛАМА АЯҚТАЛДЫ -----','','Алушыға нұсқаулық','ozgeshifr сайтын немесе қоса берілген index.html файлын ашыңыз. Осы алгоритм мен әліпбиді таңдаңыз. Хабарламаны толық көшіріп, кілтті енгізіңіз. '+(snapshot.decrypt?'Қажет болса шифрлау режимін таңдаңыз.':'Дешифрлау батырмасын басыңыз.'),'Блоктық шифрдағы сандық префикс пен соңғы бос орындарды сақтаңыз. Параметрлерді дәл көшіру үшін .tamga.json файлын тіркеуге болады.');
- return lines.join('\n');
-}
-function emailAddress(){
- if(!$('email').value.trim()||!$('email').checkValidity())throw Error('Алушының дұрыс email мекенжайын енгізіңіз.');
- return $('email').value.trim();
-}
-function emailAction(action){
- try{action();}catch(error){$('emailStatus').textContent=error.message;}
 }
 async function run(){
  if(busy)return;
@@ -454,7 +519,7 @@ async function run(){
   if(current!==algorithm||$('input').value!==text||$('alphabet').value!==alphabet||$('mode').value!==(decrypt?'decrypt':'encrypt')||JSON.stringify(options)!==JSON.stringify(fieldValues()))return;
   snapshot={algorithm,alphabet,options,decrypt,result};
   $('output').value=result;$('status').textContent=(decrypt?'Дешифрлау':'Шифрлау')+' аяқталды · '+[...result].length+' таңба.';
-  for(const id of ['copy','swap','txt','packet','mail','send','eml'])$(id).disabled=false;
+  for(const id of ['copy','swap','txt','packet'])$(id).disabled=false;
   showVisual(options);
  }catch(error){$('status').textContent=error.message;}
  finally{busy=false;$('run').disabled=false;}
@@ -489,7 +554,10 @@ $('copy').onclick=async()=>{
  catch{if(snapshot){$('output').focus();$('output').select();$('status').textContent='Мәтін белгіленді. Ctrl+C немесе ⌘C басыңыз.';}}
 };
 $('txt').onclick=()=>{if(snapshot)saveFile('ozgeshifr-result.txt',snapshot.result,'text/plain;charset=utf-8');};
-$('packet').onclick=()=>emailAction(()=>saveFile('message.ozgeshifr.json',JSON.stringify(payload(),null,2),'application/json'));
+$('packet').onclick=()=>{
+ try{saveFile('message.ozgeshifr.json',JSON.stringify(payload(),null,2),'application/json');}
+ catch(error){$('status').textContent=error.message;}
+};
 $('source').onclick=()=>saveFile('index.html','<!doctype html>\n'+viewSource,'text/html;charset=utf-8');
 $('import').onchange=async()=>{
  try{
@@ -505,48 +573,40 @@ $('import').onchange=async()=>{
  }catch(error){$('status').textContent=error.message;}
  finally{$('import').value='';}
 };
-$('mail').onclick=()=>emailAction(()=>{
- const recipient=emailAddress(),body=emailContent(),subject='ozgeshifr · '+def().name;
- const link='mailto:'+encodeURIComponent(recipient)+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
- if(link.length>1800){$('emailStatus').textContent='Хат ұзын. .eml файлын сақтап, пошта қолданбасында ашыңыз немесе мәтінді хатқа көшіріңіз.';return;}
- window.location.href=link;$('emailStatus').textContent='Пошта қолданбасындағы хатты тексеріп, «Жіберу» батырмасын басыңыз.';
-});
-$('eml').onclick=()=>emailAction(()=>{
- const address=emailAddress(),subject=toBase64(new TextEncoder().encode('ozgeshifr · '+def().name));
- const body=toBase64(new TextEncoder().encode(emailContent())).match(/.{1,76}/g).join('\r\n');
- const message=['To: '+address,'Subject: =?UTF-8?B?'+subject+'?=','X-Unsent: 1','MIME-Version: 1.0','Content-Type: text/plain; charset=UTF-8','Content-Transfer-Encoding: base64','',body,''].join('\r\n');
- saveFile('ozgeshifr-message.eml',message,'message/rfc822');
- $('emailStatus').textContent='Хат файлы дайын. Пошта қолданбасында ашып, жіберіңіз.';
-});
-$('send').onclick=async()=>{
- let address,message;
- try{
-  address=emailAddress();message=emailContent();
-  if(!['service','template','publicKey'].every(id=>$(id).value.trim()))throw Error('Тікелей жіберу үшін EmailJS баптауындағы үш өрісті толтырыңыз.');
- }catch(error){$('emailStatus').textContent=error.message;return;}
- $('send').disabled=true;$('emailStatus').textContent='Пошта қызметіне жіберілуде…';
- const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),20000);
- try{
-  const response=await fetch('https://api.emailjs.com/api/v1.0/email/send',{
-   method:'POST',headers:{'Content-Type':'application/json'},signal:controller.signal,
-   body:JSON.stringify({service_id:$('service').value.trim(),template_id:$('template').value.trim(),user_id:$('publicKey').value.trim(),template_params:{to_email:address,subject:'ozgeshifr · '+def().name,message}})
-  });
-  if(!response.ok)throw Error('EmailJS хатты қабылдамады ('+response.status+'). Қызметті, үлгіні және рұқсат етілген доменді тексеріңіз.');
-  $('emailStatus').textContent='EmailJS хатты қабылдады. Алушы «Кіріс» және «Спам» бумаларын тексерсін.';
- }catch(error){
-  $('emailStatus').textContent=error.name==='AbortError'?'Жауап күту уақыты аяқталды. Жіберілген хаттарды тексеріңіз.':error instanceof TypeError?'Пошта қызметіне қосылу сәтсіз. Интернет пен EmailJS баптауын тексеріңіз.':error.message;
- }finally{clearTimeout(timer);$('send').disabled=!snapshot;}
-};
-$('saveSettings').onclick=()=>{
- try{
-  localStorage.setItem('ozgeshifr-emailjs',JSON.stringify(Object.fromEntries(['service','template','publicKey'].map(id=>[id,$(id).value.trim()]))));
-  $('settingsStatus').textContent='Баптау осы браузерде сақталды.';
- }catch{$('settingsStatus').textContent='Браузер баптауды сақтауға рұқсат бермеді. Өрістерді осы сессияда қолдануға болады.';}
-};
-try{
- const saved=JSON.parse(localStorage.getItem('ozgeshifr-emailjs')||'{}');
- for(const id of ['service','template','publicKey'])if(typeof saved[id]==='string')$(id).value=saved[id];
-}catch{}
+
+function applyTheme(theme, selectedColor, persist = true) {
+ const presets = { red: '#fb7185', emerald: '#34d399' };
+ const hex = presets[theme] || selectedColor;
+ if (!/^#[0-9a-f]{6}$/i.test(hex)) return;
+ const rgb = [1, 3, 5].map(position => parseInt(hex.slice(position, position + 2), 16));
+ // Light accents stay readable against the dark panels, including very dark custom colours.
+ const luminance = rgb.reduce((total, channel, index) => total + channel * [0.2126, 0.7152, 0.0722][index], 0);
+ const visible = luminance < 125 ? rgb.map(channel => Math.round(channel + (255 - channel) * 0.55)) : rgb;
+ const accent = '#' + visible.map(channel => channel.toString(16).padStart(2, '0')).join('');
+ document.documentElement.style.setProperty('--accent', accent);
+ document.documentElement.style.setProperty('--accent-rgb', visible.join(', '));
+ document.documentElement.style.setProperty('--on-accent', '#100d12');
+ document.documentElement.dataset.theme = theme;
+ $('themeRed').setAttribute('aria-pressed', String(theme === 'red'));
+ $('themeEmerald').setAttribute('aria-pressed', String(theme === 'emerald'));
+ $('customColor').value = hex;
+ $('themeStatus').textContent = theme === 'red' ? 'Қызыл-қара түс таңдалды.' : theme === 'emerald' ? 'Изумруд түс таңдалды.' : 'Жеке түс таңдалды.';
+ if (persist) {
+  try { localStorage.setItem('ozgeshifr-theme', JSON.stringify({ theme, color: hex })); } catch {}
+ }
+}
+$('themeRed').onclick = () => applyTheme('red', '#fb7185');
+$('themeEmerald').onclick = () => applyTheme('emerald', '#34d399');
+$('customColor').oninput = event => applyTheme('custom', event.target.value);
+let savedTheme;
+try { savedTheme = JSON.parse(localStorage.getItem('ozgeshifr-theme') || 'null'); } catch {}
+if (savedTheme && ['red', 'emerald', 'custom'].includes(savedTheme.theme) && /^#[0-9a-f]{6}$/i.test(savedTheme.color)) {
+ applyTheme(savedTheme.theme, savedTheme.color, false);
+} else {
+ applyTheme('red', '#fb7185', false);
+}
+
 render();
 
 </script></body></html>
+
