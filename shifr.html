@@ -111,7 +111,9 @@ footer { border-color: var(--line); }
  .theme-options { width: 100%; }
  .theme-button, .custom-theme { padding: 10px; }
 }
-</style></head><body><header><a href="#" class="brand">ozgeshifr.</a><nav class="header-links"><a href="#catalogue">Шифрлар</a><a href="#workspace">Зертхана</a><a href="#appearance">Түс таңдау</a></nav></header><main>
+
+.learning-head{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:22px}.learning-head h2{margin:5px 0}.learning-head p{margin:0;color:var(--muted);font-size:14px}.section-kicker{font-size:11px;letter-spacing:.14em;font-weight:700;color:var(--accent)}.step-count{white-space:nowrap;border:1px solid var(--line);border-radius:99px;padding:8px 15px;color:var(--accent);font-size:13px}.empty-state{width:100%;text-align:center;padding:40px 20px;color:var(--muted)}.empty-symbol{display:inline-grid;place-items:center;width:56px;height:56px;background:rgba(var(--accent-rgb),.09);border:1px solid var(--line);border-radius:16px;font-size:28px;color:var(--accent)}.empty-state h3{color:var(--ink);margin:18px 0 8px}.empty-state p{margin:0;font-size:14px}#explanation{counter-reset:step;display:grid;gap:10px}#explanation[hidden]{display:none}#explanation p{counter-increment:step;position:relative;margin:0;padding:16px 18px 16px 64px;background:rgba(var(--accent-rgb),.035);border:1px solid var(--line);border-radius:12px;font-size:14px;white-space:pre-wrap}#explanation p:before{content:counter(step,decimal-leading-zero);position:absolute;left:17px;top:16px;color:var(--accent);font:600 13px ui-monospace,monospace}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}.about-item{padding:20px;border:1px solid var(--line);border-radius:14px;background:#101014}.about-item h3{margin:6px 0 10px}.about-item p{font-size:14px;color:var(--muted);margin:8px 0}.about-item button{margin-top:8px}.header-links{flex-wrap:wrap}#visual{margin-top:0}#visual th{border:1px solid var(--line);padding:7px;color:var(--accent);font:12px ui-monospace,monospace}#visual table{margin-bottom:8px}@media(max-width:620px){.about-grid{grid-template-columns:1fr}.learning-head{align-items:flex-start;flex-wrap:wrap}.empty-state{padding:30px 8px}}
+</style></head><body><header><a href="#" class="brand">ozgeshifr.</a><nav class="header-links"><a href="#catalogue">Шифрлар</a><a href="#workspace">Зертхана</a><a href="#appearance">Түс таңдау</a><a href="#about">Жоба туралы</a></nav></header><main>
 <div class="eyebrow">ШИФРЛАУ СТУДИЯСЫ</div><h1>Құпияны<br>өзің басқар.</h1><p class="intro">Шифрды таңдап, хабарлама мен кілтті енгізіңіз. Нәтижені кері ашып тексеріңіз, көшіріңіз немесе файлға сақтаңыз.</p>
 
 <section class="appearance" id="appearance" aria-labelledby="appearanceTitle">
@@ -128,8 +130,11 @@ footer { border-color: var(--line); }
 <div class="row"><label>Әрекет<select id="mode"><option value="encrypt">Шифрлау</option><option value="decrypt">Дешифрлау</option></select></label><div class="actions"><button class="action" id="example">Мысал енгізу</button><label class="file-label">ozgeshifr файлын ашу<input type="file" id="import" accept=".json,application/json"></label></div></div>
 <div id="options"></div><p class="help" id="help"></p><div class="editors"><label>Хабарлама<textarea id="input" spellcheck="false" placeholder="Хабарламаны осы жерге енгізіңіз…"></textarea></label><label>Нәтиже<textarea id="output" readonly spellcheck="false" placeholder="Нәтиже осы жерде шығады…"></textarea></label></div>
 <div class="actions"><button class="action primary" id="run">Орындау</button><button class="action" id="swap" disabled>Кері әрекет</button><button class="action" id="copy" disabled>Көшіру</button><button class="action" id="txt" disabled>TXT сақтау</button><button class="action" id="packet" disabled>ozgeshifr файлын сақтау</button><button class="action" id="clear">Тазалау</button></div>
-<p class="file-note">ozgeshifr файлы алгоритмді, әліпбиді және нәтижені сақтайды. Қайта ашқанда кілтті енгізіңіз.</p><p class="status" id="status" role="status"></p><div id="visual"></div><section id="explanation" class="help" hidden aria-live="polite"></section>
+<p class="file-note">ozgeshifr файлы алгоритмді, әліпбиді және нәтижені сақтайды. Қайта ашқанда кілтті енгізіңіз.</p><p class="status" id="status" role="status"></p></section>
+<section class="panel learning-panel" aria-labelledby="visualTitle"><div class="learning-head"><div><span class="section-kicker">01 / КӨРНЕКІ КӨРСЕТІЛІМ</span><h2 id="visualTitle">Шифрдың құрылымы</h2><p>Әріптер кестелері, кілттік тізбек және орын ауыстыру</p></div><button class="action" id="copyVisual" disabled>Кестені көшіру</button></div><div id="visual"></div></section>
+<section class="panel learning-panel" aria-labelledby="stepsTitle"><div class="learning-head"><div><span class="section-kicker">02 / ЕСЕПТЕУ БАРЫСЫ</span><h2 id="stepsTitle">Қадамдық түсіндірме</h2><p>Енгізілген хабарламадан нәтижеге дейін</p></div><span class="step-count" id="stepCount">0 қадам</span></div><div id="stepsEmpty" class="empty-state"><span class="empty-symbol">↳</span><h3>Есептеуді бірге қарастырайық</h3><p>Хабарламаны енгізіп, «Орындау» батырмасын басыңыз. Әр қадам осы жерде көрсетіледі.</p></div><section id="explanation" hidden aria-live="polite"></section>
 </section>
+<section class="panel" id="about" aria-labelledby="aboutTitle"><span class="section-kicker">OZGESHIFR / ЖОБА ТУРАЛЫ</span><h2 id="aboutTitle">Бір зертхана. 14 шифр.</h2><p>ozgeshifr — «Ақпараттық қауіпсіздік негіздері (Minor)» пәніне арналған қазақ тіліндегі шифрлау студиясы. Автор: Егентаева Жібекжан Нұрғалиқызы.</p><p>Хабарламаны шифрлаңыз, кері ашып тексеріңіз, кестелер мен есептеу қадамдарын салыстырыңыз. Қазақ, орыс және латын әліпбилері, 6×6 әріптік кестелер, түс таңдау, мысалдар, TXT және ozgeshifr файлдары қолжетімді. Есептеулер осы браузерде орындалады.</p><p class="help">Классикалық әдістер оқу мен салыстыруға арналған. Парольмен шифрлау үшін AES-256-GCM таңдаңыз. Қазақша 6×6 кестеде Ё, Ъ, Ь, Э, Ю, Я қолданылмайды; олардың өңделу ережесі зертханада көрсетіледі.</p><div id="aboutCiphers" class="about-grid"></div></section>
 <div class="actions"><button class="action" id="source">Сайттың HTML кодын жүктеу</button></div><footer><strong>ozgeshifr. / Шифрлау студиясы</strong><span>Классикалық шифрлар — оқу үшін. Парольмен шифрлау үшін AES таңдаңыз.</span></footer></main>
 <script>
 'use strict';
@@ -426,7 +431,7 @@ const viewSource=document.documentElement.outerHTML;
 let current='caesar',snapshot=null,busy=false;
 const def=()=>Definitions.find(item=>item.id===current);
 function invalidate(){
- $('explanation').hidden=true;$('explanation').replaceChildren();
+ $('explanation').hidden=true;$('explanation').replaceChildren();$('stepsEmpty').hidden=false;$('stepCount').textContent='0 қадам';
  snapshot=null;$('output').value='';$('status').textContent='';
  for(const id of ['copy','swap','txt','packet'])$(id).disabled=true;
 }
@@ -462,11 +467,20 @@ function showVisual(options=fieldValues()){
    const chain=text.map((_,index)=>values[index%values.length]).join('');
    const line=document.createElement('p');line.textContent='Кілттік тізбек · '+(chain||'Хабарламаны енгізіңіз');$('visual').append(line);
   }
+  if(!$('visual').children.length){
+   if(snapshot&&['simple','columnar'].includes(current)){
+    const cols=current==='simple'?integer(options.columns,'Баған саны',1,100):keyLetters(options.key,alphabet).length;
+    const data=[...(snapshot.decrypt?snapshot.result:$('input').value)];
+    appendTable('Мәтіннің жолдармен орналасуы · '+cols+' баған',data.slice(0,360),cols);
+   }else{const empty=document.createElement('div');empty.className='empty-state';const h=document.createElement('h3'),p=document.createElement('p');h.textContent=snapshot?'Нәтиженің талдауы төменде':'Шифрдың құрылымын зерттеңіз';p.textContent=snapshot?'Бұл әдістің есептеу ережелері «Қадамдық түсіндірме» бөлімінде берілген.':'Әдісті таңдап, кілт пен хабарламаны енгізіңіз. Кестелік әдістерде 6×6 кесте көрсетіледі.';empty.append(h,p);$('visual').append(empty);}
+  }
  }catch(error){const line=document.createElement('p');line.textContent=error.message;$('visual').append(line);}
+ $('copyVisual').disabled=!$('visual').querySelector('table');
 }
+
 function showExplanation(text,result,options,decrypt){
- const box=$('explanation');box.replaceChildren();box.hidden=false;
- const add=value=>{const p=document.createElement('p');p.textContent=value;box.append(p);};
+ const box=$('explanation');box.replaceChildren();box.hidden=false;$('stepsEmpty').hidden=true;
+ const add=value=>{const p=document.createElement('p');p.textContent=value;box.append(p);$('stepCount').textContent=box.children.length+' қадам';};
  const alphabet=Alphabets[$('alphabet').value],direction=decrypt?-1:1;
  add('Нәтиже қалай алынды? '+(decrypt?'Дешифрлау':'Шифрлау'));
  const limit=60;
@@ -496,6 +510,23 @@ function showExplanation(text,result,options,decrypt){
  }else{
   const rules={simple:'Мәтін жолмен толтырылады, бағанмен оқылады. Баған саны: '+options.columns,columnar:'Кілт әріптері әліпби бойынша сұрыпталып, бағандар сол ретпен оқылады. Кілт: '+options.key,double:'Блоктардағы бағандар '+options.colKey+', жолдар '+options.rowKey+' ретімен оқылады. Кері әрекет осы орындарды қалпына келтіреді.',magic:'Мәтін сиқырлы шаршы нөмірлері бойынша ауыстырылады. Өлшем: '+options.size,caesar:'Әріп индексіне '+options.shift+' '+(decrypt?'шегеріледі':'қосылады')+'. Индекс әліпби ұзындығы бойынша модульмен есептеледі.',vigenere:'Кілт қайталанады. Әріп индексіне сәйкес кілт әрпінің индексі '+(decrypt?'шегеріледі':'қосылады')+'.',gronsfeld:'Цифрлық кілт қайталанады. Әріп сәйкес цифрға '+(decrypt?'кері':'алға')+' жылжиды.',affine:'E(x) = (a×x+b) mod m; D(y) = a⁻¹×(y−b) mod m. a='+options.a+', b='+options.b+', m='+alphabet.length,substitution:'Кілттің қайталанбайтын әріптері және қалған әліпби алмастыру қатарын құрайды.',aes:'Парольден PBKDF2/SHA-256 арқылы кілт алынады. AES-256-GCM мәтінді өңдеп, тұтастығын тексереді. Кездейсоқ тұз бен IV салдарынан бір мәтіннің шифры әр жолы өзгеше болады.'};
   add(rules[current]);
+  if(['simple','columnar','double','magic'].includes(current)){
+   if(current==='simple'||current==='columnar'){
+    const cols=current==='simple'?integer(options.columns,'Баған саны',1,100):keyLetters(options.key,alphabet).length;
+    const order=current==='simple'?Array.from({length:cols},(_,i)=>i):letterOrder(keyLetters(options.key,alphabet),alphabet);
+    add('Бағандарды оқу реті: '+order.map(i=>i+1).join(' → ')+'.');
+    const data=[...(decrypt?result:text)];
+    order.slice(0,60).forEach(col=>{let segment='';for(let i=col;i<data.length;i+=cols)segment+=data[i];add((col+1)+'-баған: '+JSON.stringify(segment.slice(0,120))+(decrypt?' → бастапқы орнына жазылады':' → нәтижеге жалғанады'));});
+   }else{
+    const order=current==='magic'?magicSquare(integer(options.size,'Өлшем',3,8)).map(n=>n-1):permutation(options.rowKey).flatMap(row=>permutation(options.colKey).map(col=>row*permutation(options.colKey).length+col));
+    add('Бір блоктағы бастапқы орындарды оқу реті: '+order.map(i=>i+1).join(', ')+'.');
+    add('Ұзындық префиксі бастапқы таңба санын сақтайды. Соңғы блок бос орынмен толтырылады; кері ашқанда тек қосылған бос орындар алынады.');
+    const source=decrypt?readLength(text,order.length).body:[...text];
+    order.slice(0,60).forEach((position,i)=>add(decrypt?'Блоктағы '+(i+1)+'-таңба '+JSON.stringify(source[i]??' ')+' → '+(position+1)+'-орын':'Бастапқы '+(position+1)+'-таңба '+JSON.stringify(source[position]??' ')+' → блоктағы '+(i+1)+'-орын'));
+    add('Жоғарыда бірінші блоктың қадамдары берілген. Қалған блоктар дәл осы ережемен өңделеді.');
+   }
+  }
+
   if(['caesar','vigenere','gronsfeld','affine','substitution'].includes(current)){
    let j=0;const out=[...result];[...text.toUpperCase()].slice(0,limit).forEach((c,i)=>{const x=alphabet.indexOf(c);if(x>=0){const k=current==='vigenere'?keyLetters(options.key,alphabet)[j%options.key.length]:current==='gronsfeld'?options.digits[j%options.digits.length]:null;add(c+' (индекс '+x+')'+(k?' · кілт '+k:'')+' → '+out[i]+' (индекс '+alphabet.indexOf(out[i])+')');j++;}});
   }
@@ -561,6 +592,35 @@ async function run(){
  }catch(error){$('status').textContent=error.message;}
  finally{busy=false;$('run').disabled=false;}
 }
+const Theory={
+ simple:'Кілт — баған саны. Мәтін жолдарға жазылып, бағандар жоғарыдан төмен оқылады. Кері ашқанда баған ұзындықтары арқылы бастапқы жолдар қалпына келеді.',
+ columnar:'Кілт әріптерінің әліпбидегі орны бағандардың оқу ретін анықтайды. Қайталанған әріптерде бастапқы реттілік сақталады.',
+ double:'Сандық екі кілт блоктың бағандары мен жолдарының оқу ретін береді. Әр кілт 1-ден n-ге дейінгі қайталанбайтын сандардан тұрады.',
+ magic:'3×3–8×8 сиқырлы шаршы нөмірлері таңбалардың оқу ретін анықтайды. Бір жолдың, бағанның және негізгі диагональдардың қосындылары бірдей.',
+ polybius:'6×6 кестедегі әріп екі санмен беріледі: алдымен жол, содан кейін баған. Мысалы, 23 — екінші жол, үшінші баған. Кестеден тыс таңбалар ~Unicode токенімен сақталады.',
+ trisemus:'Кілттік сөз қайталанбайтын әріптермен кестенің басына жазылады. Шифрлауда әріп сол бағандағы келесі жолға, кері ашқанда алдыңғы жолға ауысады.',
+ caesar:'Барлық әріп бірдей k орынға жылжиды: E(x)=(x+k) mod m. Дешифрлауда k шегеріледі. m — таңдалған әліпбидің ұзындығы.',
+ vigenere:'Әріптік кілт хабарлама бойына қайталанады. Хабарлама индексіне кілт әрпінің индексі қосылады. Бос орындар кілт тізбегін жылжытпайды.',
+ gronsfeld:'Виженерге ұқсас, бірақ кілт цифрлардан тұрады. Әр әріп қайталанатын цифрлық тізбектің сәйкес санына жылжиды.',
+ wheatstone:'Екі 6×6 кесте екі кілтпен жасалады. Әріп жұбының жолдары сақталып, бағандары алмасады; бірінші нәтиже оң, екіншісі сол кестеден оқылады. Кері ашуда кестелердің реті ауысады.',
+ playfair:'Мәтін жұптарға бөлінеді. Бір жолда әріптер оңға, бір бағанда төмен жылжиды; басқа жағдайда тіктөртбұрыштың өзге бұрыштары алынады. Қайталанған жұптар толтырғышпен бөлінеді.',
+ affine:'E(x)=(a×x+b) mod m. a мен m өзара жай болуы тиіс. Кері ашуда a санының модульдік кері элементі қолданылады.',
+ substitution:'Кілттік сөздің қайталанбайтын әріптері мен қалған әліпби жаңа алмастыру қатарын жасайды. Әр бастапқы әріп сәйкес орынның әрпімен ауысады.',
+ aes:'Парольден PBKDF2/SHA-256 арқылы 256 биттік кілт алынады. AES-GCM мәтінді шифрлап, өзгертілмегенін тексереді. Кездейсоқ тұз бен IV нәтижеге қосылып сақталады; пароль файлға жазылмайды.'
+};
+Definitions.forEach((definition,index)=>{
+ const article=document.createElement('article');article.className='about-item';
+ const number=document.createElement('span');number.className='section-kicker';number.textContent=String(index+1).padStart(2,'0')+' / '+definition.category;
+ const h=document.createElement('h3');h.textContent=definition.name;
+ const p=document.createElement('p');p.textContent=Theory[definition.id];
+ const button=document.createElement('button');button.className='action';button.textContent='Зертханада ашу ↗';button.onclick=()=>choose(definition.id);
+ article.append(number,h,p,button);$('aboutCiphers').append(article);
+});
+$('copyVisual').onclick=async()=>{
+ const text=[...$('visual').querySelectorAll('table')].map(table=>[...table.rows].map(row=>[...row.cells].map(cell=>cell.textContent).join('\t')).join('\n')).join('\n\n');
+ try{await navigator.clipboard.writeText(text);$('copyVisual').textContent='Кесте көшірілді';}catch{$('copyVisual').textContent='Көшіру қолжетімсіз';}
+ setTimeout(()=>{$('copyVisual').textContent='Кестені көшіру';},2000);
+};
 $('algorithm').replaceChildren(...Definitions.map(definition=>{const option=document.createElement('option');option.value=definition.id;option.textContent=definition.name;return option;}));
 Definitions.forEach(definition=>{
  const button=document.createElement('button');button.className='cipher';
